@@ -1,0 +1,8 @@
+Lead_ID,Name,Company,Email,Phone,Status,Source,Notes,Follow_Up_Date,Added_On
+L001,Rahul Sharma,TechCorp Pvt Ltd,rahul@techcorp.in,9876543210,Contacted,LinkedIn,Interested in SaaS product demo,2024-12-20,2024-12-10
+L002,Priya Nair,Edu Solutions,priya.nair@edusol.com,8765432109,Interested,Referral,Requested pricing details,2024-12-22,2024-12-11
+L003,Aakash Mehta,RetailMart,aakash@retailmart.com,7654321098,New,Cold Call,Left voicemail. Follow up.,2024-12-23,2024-12-12
+L004,Sneha Reddy,StartupHub,sneha.r@startuphub.io,6543210987,Negotiation,Website,Discussing annual plan discount,2024-12-21,2024-12-09
+L005,Vikram Das,FinTech Ltd,vikram.das@fintech.in,9988776655,Closed,LinkedIn,Deal closed. Onboarding in Jan.,Not Set,2024-12-05
+L006,Anitha Rao,MediCare Systems,anitha@medicare.com,8877665544,Lost,Cold Email,Budget constraints. Follow next quarter.,Not Set,2024-12-08
+L007,Deepak Kumar,CloudBase,deepak.k@cloudbase.io,7766554433,New,Referral,New inbound lead. Schedule call.,2024-12-25,2024-12-13
